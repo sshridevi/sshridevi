@@ -1,16 +1,33 @@
 ## Hi there 👋
 
-<!--
-**sshridevi/sshridevi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Shridevi
 
-Here are some ideas to get you started:
+Senior Software Engineer with 10+ years of experience building enterprise applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- Java
+- Spring Boot
+- Microservices
+- Kafka
+- REST APIs
+- AWS
+- SQL
+
+## Currently Learning
+
+- ReactJS
+- Machine Learning
+- Generative AI
+- Agentic AI
+
+## Featured Projects
+
+- Spring Boot Microservices
+- Java DSA Practice
+- Kafka Event Processing
+- AI RAG Chatbot
+
+## Connect
+
+LinkedIn: <your linkedin>
